@@ -1,15 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-11 13:31">
+<yml_catalog date="2026-12-11 13:41">
   <shop>
     <name>Procraft</name>
     <currencies>
       <currency id="UAH" rate="1"/>
     </currencies>
     <offers>
-      <offer id="ZZTEST-A" available="true"><price>280</price><currencyId>UAH</currencyId><vendorCode>DT1800</vendorCode><stock_quantity>3</stock_quantity></offer>
-      <offer id="000060" available="false"><price>300</price><currencyId>UAH</currencyId><stock_quantity>0</stock_quantity></offer>
-      <offer id="002501" available="false"><price>2100</price><oldprice>2500</oldprice><currencyId>UAH</currencyId><vendorCode>002501</vendorCode><stock_quantity>0</stock_quantity></offer>
-      <offer id="000026" available="false"><currencyId>UAH</currencyId><vendorCode>000026</vendorCode><availability>preorder</availability></offer>
+      <offer id="002501" available="false"><price>2100</price><oldprice>0</oldprice><currencyId>UAH</currencyId><vendorCode>002501</vendorCode><stock_quantity>0</stock_quantity></offer>
+      <offer id="000026" available="false"><currencyId>UAH</currencyId><vendorCode>000026</vendorCode><availability>out_of_stock</availability><stock_quantity>0</stock_quantity></offer>
     </offers>
   </shop>
 </yml_catalog>
