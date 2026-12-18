@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-17 17:53">
+<yml_catalog date="2026-12-18 11:04">
   <shop>
     <name>Procraft</name>
     <currencies>
@@ -1628,7 +1628,7 @@
         <currencyId>UAH</currencyId>
         <vendorCode>030020</vendorCode>
         <availability>in_stock</availability>
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>5</stock_quantity>
       </offer>
       <offer id="030025" available="true">
         <price>2100</price>
@@ -1789,7 +1789,7 @@
         <currencyId>UAH</currencyId>
         <vendorCode>030211</vendorCode>
         <availability>in_stock</availability>
-        <stock_quantity>10</stock_quantity>
+        <stock_quantity>9</stock_quantity>
       </offer>
       <offer id="030214" available="true">
         <price>530</price>
@@ -1932,12 +1932,12 @@
         <availability>in_stock</availability>
         <stock_quantity>1</stock_quantity>
       </offer>
-      <offer id="030261" available="true">
+      <offer id="030261" available="false">
         <price>650</price>
         <currencyId>UAH</currencyId>
         <vendorCode>030261</vendorCode>
-        <availability>in_stock</availability>
-        <stock_quantity>1</stock_quantity>
+        <availability>out_of_stock</availability>
+        <stock_quantity>0</stock_quantity>
       </offer>
       <offer id="030262" available="false">
         <price>1800</price>
