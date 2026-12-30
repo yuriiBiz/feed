@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-30 10:44">
+<yml_catalog date="2026-12-30 11:44">
   <shop>
     <name>Procraft</name>
     <currencies>
@@ -152,13 +152,6 @@
         <vendorCode>000170</vendorCode>
         <availability>in_stock</availability>
         <stock_quantity>1</stock_quantity>
-      </offer>
-      <offer id="000171" available="false">
-        <price>3510</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>000171</vendorCode>
-        <availability>out_of_stock</availability>
-        <stock_quantity>0</stock_quantity>
       </offer>
       <offer id="000180" available="true">
         <price>1250</price>
@@ -391,13 +384,6 @@
         <availability>in_stock</availability>
         <stock_quantity>1</stock_quantity>
       </offer>
-      <offer id="001010" available="false">
-        <price>1600</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>001010</vendorCode>
-        <availability>out_of_stock</availability>
-        <stock_quantity>0</stock_quantity>
-      </offer>
       <offer id="001020" available="true">
         <price>2200</price>
         <currencyId>UAH</currencyId>
@@ -552,13 +538,6 @@
         <availability>in_stock</availability>
         <stock_quantity>2</stock_quantity>
       </offer>
-      <offer id="002002" available="false">
-        <price>3510</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>002002</vendorCode>
-        <availability>out_of_stock</availability>
-        <stock_quantity>0</stock_quantity>
-      </offer>
       <offer id="002100" available="false">
         <price>770</price>
         <currencyId>UAH</currencyId>
@@ -598,13 +577,6 @@
         <price>2985</price>
         <currencyId>UAH</currencyId>
         <vendorCode>002300</vendorCode>
-        <availability>out_of_stock</availability>
-        <stock_quantity>0</stock_quantity>
-      </offer>
-      <offer id="002350" available="false">
-        <price>2740</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>002350</vendorCode>
         <availability>out_of_stock</availability>
         <stock_quantity>0</stock_quantity>
       </offer>
@@ -740,13 +712,6 @@
         <vendorCode>004004</vendorCode>
         <availability>in_stock</availability>
         <stock_quantity>1</stock_quantity>
-      </offer>
-      <offer id="004501" available="false">
-        <price>2950</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>004501</vendorCode>
-        <availability>out_of_stock</availability>
-        <stock_quantity>0</stock_quantity>
       </offer>
       <offer id="005002" available="true">
         <price>9360</price>
@@ -965,13 +930,6 @@
         <availability>in_stock</availability>
         <stock_quantity>1</stock_quantity>
       </offer>
-      <offer id="011505" available="false">
-        <price>2085</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>011505</vendorCode>
-        <availability>out_of_stock</availability>
-        <stock_quantity>0</stock_quantity>
-      </offer>
       <offer id="012001" available="true">
         <price>1040</price>
         <currencyId>UAH</currencyId>
@@ -1112,13 +1070,6 @@
         <availability>in_stock</availability>
         <stock_quantity>1</stock_quantity>
       </offer>
-      <offer id="015502" available="false">
-        <price>2040</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>015502</vendorCode>
-        <availability>out_of_stock</availability>
-        <stock_quantity>0</stock_quantity>
-      </offer>
       <offer id="016001" available="true">
         <price>1500</price>
         <currencyId>UAH</currencyId>
@@ -1195,13 +1146,6 @@
         <vendorCode>017004</vendorCode>
         <availability>in_stock</availability>
         <stock_quantity>1</stock_quantity>
-      </offer>
-      <offer id="017500" available="false">
-        <price>2520</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>017500</vendorCode>
-        <availability>out_of_stock</availability>
-        <stock_quantity>0</stock_quantity>
       </offer>
       <offer id="018001" available="false">
         <price>4410</price>
@@ -1340,13 +1284,6 @@
         <price>3165</price>
         <currencyId>UAH</currencyId>
         <vendorCode>021006</vendorCode>
-        <availability>out_of_stock</availability>
-        <stock_quantity>0</stock_quantity>
-      </offer>
-      <offer id="021008" available="false">
-        <price>2450</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>021008</vendorCode>
         <availability>out_of_stock</availability>
         <stock_quantity>0</stock_quantity>
       </offer>
@@ -1511,26 +1448,12 @@
         <availability>in_stock</availability>
         <stock_quantity>3</stock_quantity>
       </offer>
-      <offer id="030036" available="false">
-        <price>2475</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>030036</vendorCode>
-        <availability>out_of_stock</availability>
-        <stock_quantity>0</stock_quantity>
-      </offer>
       <offer id="030039" available="true">
         <price>3300</price>
         <currencyId>UAH</currencyId>
         <vendorCode>030039</vendorCode>
         <availability>in_stock</availability>
         <stock_quantity>2</stock_quantity>
-      </offer>
-      <offer id="030040" available="false">
-        <price>2450</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>030040</vendorCode>
-        <availability>out_of_stock</availability>
-        <stock_quantity>0</stock_quantity>
       </offer>
       <offer id="030045" available="false">
         <price>1200</price>
@@ -1664,13 +1587,6 @@
         <vendorCode>030239</vendorCode>
         <availability>in_stock</availability>
         <stock_quantity>1</stock_quantity>
-      </offer>
-      <offer id="030242" available="false">
-        <price>1620</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>030242</vendorCode>
-        <availability>out_of_stock</availability>
-        <stock_quantity>0</stock_quantity>
       </offer>
       <offer id="030248" available="true">
         <price>1590</price>
@@ -2164,20 +2080,6 @@
         <availability>in_stock</availability>
         <stock_quantity>1</stock_quantity>
       </offer>
-      <offer id="073004" available="false">
-        <price>2940</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>073004</vendorCode>
-        <availability>out_of_stock</availability>
-        <stock_quantity>0</stock_quantity>
-      </offer>
-      <offer id="073204" available="false">
-        <price>3280</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>073204</vendorCode>
-        <availability>out_of_stock</availability>
-        <stock_quantity>0</stock_quantity>
-      </offer>
       <offer id="073802" available="true">
         <price>10600</price>
         <currencyId>UAH</currencyId>
@@ -2318,13 +2220,6 @@
         <availability>in_stock</availability>
         <stock_quantity>2</stock_quantity>
       </offer>
-      <offer id="600502" available="false">
-        <price>3000</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>600502</vendorCode>
-        <availability>out_of_stock</availability>
-        <stock_quantity>0</stock_quantity>
-      </offer>
       <offer id="600620" available="true">
         <price>3300</price>
         <currencyId>UAH</currencyId>
@@ -2346,26 +2241,12 @@
         <availability>in_stock</availability>
         <stock_quantity>1</stock_quantity>
       </offer>
-      <offer id="604504" available="false">
-        <price>3050</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>604504</vendorCode>
-        <availability>out_of_stock</availability>
-        <stock_quantity>0</stock_quantity>
-      </offer>
       <offer id="701800" available="true">
         <price>2400</price>
         <currencyId>UAH</currencyId>
         <vendorCode>701800</vendorCode>
         <availability>in_stock</availability>
         <stock_quantity>1</stock_quantity>
-      </offer>
-      <offer id="702000" available="false">
-        <price>3240</price>
-        <currencyId>UAH</currencyId>
-        <vendorCode>702000</vendorCode>
-        <availability>out_of_stock</availability>
-        <stock_quantity>0</stock_quantity>
       </offer>
       <offer id="702400" available="true">
         <price>4350</price>
